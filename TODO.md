@@ -1,0 +1,1 @@
+- [x] Redesign AgendaForm with minimalist layout and soft colors
